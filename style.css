@@ -1,0 +1,16 @@
+.back_color{background-color:rgb(10, 51, 10);}
+
+.my-navbar {
+    background-color: #061728; 
+}
+
+.color_box{background-color: #dec79c;}
+
+.card{
+  transition: 0.3s ease;
+}
+
+.card:hover{
+  transform: scale(1.08);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
